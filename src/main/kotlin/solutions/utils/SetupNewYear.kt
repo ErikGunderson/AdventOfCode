@@ -4,7 +4,7 @@ import java.io.File
 import java.io.PrintWriter
 
 fun main() {
-    SetupNewYear.setupYear("2025")
+    SetupNewYear.setupYear("2026")
 }
 
 class SetupNewYear {
